@@ -1,4 +1,3 @@
-
 # Создаём строку
 name = "Kirill Makedonsky"
 
@@ -8,7 +7,7 @@ print("rill" in name)    # True
 print("Igor" in name)    # False
 print("kirill" in name)  # False
 
-print("")
+print()
 
 # Создаём строку с номером телефона
 phone_number = "89991234567"
@@ -20,7 +19,7 @@ print(phone_number[4])  # 1
 
 # Обращение к несуществующему индексу
 # print(phone_number[15])  # IndexError
-print("")
+print()
 
 language = "Python"
 # Получаем последний символ
@@ -30,10 +29,8 @@ print(language[-2])  # o
 # Получаем первый символ через отрицательный индекс
 print(language[-6])  # P
 
-print("")
+print()
 
-phone_number_2 = "89991234567"
-language_2 = "Python"
 # Получаем символы с индекса 1 до 4 (не включительно)
 print(phone_number[1:4])  # 999
 # Используем положительный и отрицательный индексы

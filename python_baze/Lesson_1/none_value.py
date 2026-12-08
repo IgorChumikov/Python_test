@@ -1,5 +1,3 @@
-
-
 score = None
 print(score)        # None
 print(type(score))  # <class 'NoneType'>

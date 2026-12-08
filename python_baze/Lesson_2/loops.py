@@ -1,15 +1,14 @@
 # Цикл выполняется 5 раз
-for i in range(5):
-    print(i, "Привет")
+for number in range(5):
+    print(number, "Привет")
 
-print("")
+print()
 
 # Создаём счётчик
 count = 0
 
 # Выполняем цикл, пока count меньше 5
 while count < 5:
-
     # Выводим сообщение
     print(count, "Привет")
 

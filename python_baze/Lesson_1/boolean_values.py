@@ -1,4 +1,3 @@
-
 # Ноль преобразуется в False
 print(bool(0))  # False
 

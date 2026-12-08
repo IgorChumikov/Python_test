@@ -1,11 +1,9 @@
-
-
 # Задание 1
-# Дана строка: work = "ha" Выведи смех из 7 повторений подряд. Ожидаемый результат: hahahahahahaha
+# Дана строка: laugh = "ha" Выведи смех из 7 повторений подряд. Ожидаемый результат: hahahahahahaha
 
 print("Задание 1")
-work = "ha"
-print(work * 7)
+laugh = "ha"
+print(laugh * 7)
 
 print()
 
@@ -27,18 +25,18 @@ print(a ** b)
 
 print()
 
-# Задание 3. Преобразование типов Даны строки: x = "2026" y = "17.77" Преобразуй:
-# - x в int;
-# - x в float;
-# - y в float.
+# Задание 3. Преобразование типов Даны строки: year_text = "2026" price_text = "17.77" Преобразуй:
+# - year_text в int;
+# - year_text в float;
+# - price_text в float.
 
 print("Задание 3")
-x = "2026"
-y = "17.77"
+year_text = "2026"
+price_text = "17.77"
 
-print(int(x))
-print(float(x))
-print(float(y))
+print(int(year_text))
+print(float(year_text))
+print(float(price_text))
 
 print()
 
@@ -52,7 +50,6 @@ bonus = "50"
 
 bonus = int(bonus)
 total += bonus
-
 
 print("Total: " + str(total))
 
