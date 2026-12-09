@@ -3,6 +3,7 @@ languages = {"python", "javascript", "c++", "c#"}
 
 print(languages)
 
+# Пустое множество создают через set(). Запись {} создаёт пустой словарь.
 language_list = ["python", "javascript", "c++", "c++"]
 print(language_list)
 

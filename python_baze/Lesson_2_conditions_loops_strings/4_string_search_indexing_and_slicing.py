@@ -2,6 +2,7 @@
 name = "Kirill Makedonsky"
 
 # Проверяем наличие подстроки в строке
+# Поиск через in учитывает регистр букв.
 print("Kirill" in name)  # True
 print("rill" in name)    # True
 print("Igor" in name)    # False
@@ -18,6 +19,7 @@ print(phone_number[1])  # 9
 print(phone_number[4])  # 1
 
 # Обращение к несуществующему индексу
+# Если индекс выходит за границы строки, Python вызывает IndexError.
 # print(phone_number[15])  # IndexError
 print()
 

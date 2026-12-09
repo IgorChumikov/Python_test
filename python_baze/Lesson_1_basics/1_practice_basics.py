@@ -48,6 +48,7 @@ print("Задание 4")
 total = 100
 bonus = "50"
 
+# int() превращает строку в число, чтобы прибавить её к total.
 bonus = int(bonus)
 total += bonus
 

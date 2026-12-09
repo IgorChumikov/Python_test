@@ -1,3 +1,5 @@
+# None обозначает отсутствие значения, например когда результат ещё неизвестен.
+# Чтобы проверить отсутствие значения, используют score is None.
 score = None
 print(score)        # None
 print(type(score))  # <class 'NoneType'>
