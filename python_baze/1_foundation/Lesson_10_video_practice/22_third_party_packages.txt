@@ -1,0 +1,14 @@
+02:59:29 — Установка сторонних библиотек
+
+Создай виртуальное окружение и активируй его:
+
+    python3 -m venv venv
+    source venv/bin/activate
+
+В Windows PowerShell используй py -m venv venv и .\\venv\\Scripts\\Activate.ps1.
+В активированном окружении выполни:
+
+    python -m pip install requests
+    python -m pip show requests
+
+Подсказка: Найди строку Location в выводе pip show и проверь, что она указывает внутрь venv.
